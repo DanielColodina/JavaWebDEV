@@ -1,0 +1,18 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Pessoa",
+            "request": "launch",
+            "mainClass": "Encapsulamento.Pessoa",
+            "projectName": "MatheusLeandro_8c07b06f"
+        },
+        {
+            "name": "Launch Chrome",
+            "request": "launch",
+            "type": "chrome",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}
