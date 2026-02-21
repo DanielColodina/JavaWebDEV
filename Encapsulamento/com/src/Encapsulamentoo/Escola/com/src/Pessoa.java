@@ -1,7 +1,7 @@
 package Encapsulamentoo.Escola.com.src;
 //SuperClasse
 
-public class Pessoa {
+public abstract class Pessoa {
     
     //Atributos
     private String nome;
@@ -15,6 +15,7 @@ public class Pessoa {
         this.cor  = cor;
     }
 
+        //GETTERS E SETTERS
         public void setNome(String nome) {
             this.nome = nome;
         }
@@ -41,8 +42,12 @@ public class Pessoa {
             this.cor = cor;
         }
 
-        public String cor() {
+        // Renomeado para o getter convencional getCor() para facilitar o uso
+        public String getCor() {
             return cor;
         }
-        
+
+        //Metodo Abstrato(Sem corpo)
+        public abstract void MostrarProfissao();
+
 }
