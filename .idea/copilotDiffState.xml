@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/BancoDeDados/src/main/java/org/example/GetConnection/br/com/caelum/jdbc/modelo/Contato.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/BancoDeDados/src/main/java/org/example/GetConnection/br/com/caelum/jdbc/modelo/Contato.java" />
+              <option name="originalContent" value="package org.example.GetConnection.br.com.caelum.jdbc.modelo;&#10;import java.util.Calendar;&#10;&#10;&#10;public class Contato {&#10;&#10;    //Conector&#10;&#10;    //Atributos&#10;    private Long id;&#10;    private String nome;&#10;    private String email;&#10;    private String endereco;&#10;    private String dataNascimento;&#10;&#10;    //Metodos getters e setters&#10;&#10;    // NOME&#10;    public String getNome(){&#10;        return this.getNome();&#10;    }&#10;    public void setNome(String novo) {&#10;        this.nome = novo;&#10;    }&#10;&#10;    // Email&#10;    public String getEmail() {&#10;        return this.getEmail();&#10;    }&#10;    public void setEmail(String novo) {&#10;        this.email = novo;&#10;    }&#10;&#10;    //Endereco&#10;    public String getEndereco() {&#10;        return this.getEndereco();&#10;    }&#10;    public void setEndereco(String novo) {&#10;        this.endereco = novo;&#10;    }&#10;&#10;    //DataNascimento&#10;    public String getDataNascimento() {&#10;        return this.getDataNascimento();&#10;    }&#10;    public void setDataNascimento(Calendar DataNascimento){&#10;        this.dataNascimento = dataNascimento;&#10;    }&#10;&#10;    //ID&#10;    public Long getId(){&#10;        return this.getId();&#10;    }&#10;    public void setId(Long novo) {&#10;        this.id = novo;&#10;    }&#10;&#10;}&#10;" />
+              <option name="updatedContent" value="package org.example.GetConnection.br.com.caelum.jdbc.modelo;&#10;import java.util.Calendar;&#10;&#10;&#10;public class Contato {&#10;&#10;    //Conector&#10;&#10;    //Atributos&#10;    private Long id;&#10;    private String nome;&#10;    private String email;&#10;    private String endereco;&#10;    private Calendar dataNascimento;&#10;&#10;    //Metodos getters e setters&#10;&#10;    // NOME&#10;    public String getNome(){&#10;        return this.nome;&#10;    }&#10;    public void setNome(String novo) {&#10;        this.nome = novo;&#10;    }&#10;&#10;    // Email&#10;    public String getEmail() {&#10;        return this.email;&#10;    }&#10;    public void setEmail(String novo) {&#10;        this.email = novo;&#10;    }&#10;&#10;    //Endereco&#10;    public String getEndereco() {&#10;        return this.endereco;&#10;    }&#10;    public void setEndereco(String novo) {&#10;        this.endereco = novo;&#10;    }&#10;&#10;    //DataNascimento&#10;    public Calendar getDataNascimento() {&#10;        return this.dataNascimento;&#10;    }&#10;    public void setDataNascimento(Calendar dataNascimento){&#10;        this.dataNascimento = dataNascimento;&#10;    }&#10;&#10;    //ID&#10;    public Long getId(){&#10;        return this.id;&#10;    }&#10;    public void setId(Long novo) {&#10;        this.id = novo;&#10;    }&#10;&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
